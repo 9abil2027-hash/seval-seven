@@ -1,2 +1,0 @@
-# seval-seven
-nasılsın 
